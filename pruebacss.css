@@ -1,0 +1,222 @@
+#encabezado {
+    background-color: black;
+    height: 80px;
+    width: 100%;
+    padding-left: 70px;
+    padding-top: 10px;   
+}
+
+#encabezado img {
+    height: 60px;
+    width: 60px;
+}
+
+.Boton_encabezado {
+    background-color: black;
+    color: gray;
+    border: 0px;
+    height: 40px;
+    width: 100px;
+    position: relative;
+    bottom: 25px;
+    left: 900px;
+    margin-right: 30px;
+    font-size: larger;
+    font-weight: bold;
+    background: none;
+
+}
+#casting {
+    display: inline-block;
+    border-radius: 99px;
+    background-color: black;
+    color: red;
+    font-size: 20px;
+    margin-left: 40px;
+    padding: 10px 10px;
+    background: rgb(241, 110, 110);
+    background-size: contain;
+    width: 220px;
+}
+
+#Unete {
+    font-size: 140px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+    padding-right: 40px;
+}
+
+#acompanamiento {
+    font-size: 25px;
+    margin-bottom: 150px;
+    margin-left: 50px;
+}
+
+.menu {
+
+    width: 100vw;
+    height: 1050px;
+    
+
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(3, 500px);
+    grid-template-rows: auto;
+    justify-items: left;
+    row-gap: 20px;
+    column-gap: 80px;
+    padding-left: 30px;
+    
+    
+}
+.see_more {
+    color: crimson;
+    font-size: 20px;
+}
+
+.contenedor {
+    background-color: black;
+    color: white;
+    width:550px;
+    height: 90%;
+    margin-bottom: 12px;
+    margin-top: 12px;
+    margin-left: 1px;
+    border-radius: 5%;
+}
+
+
+.contactar {
+    background-color: rgb(41, 41, 41);
+    color: white;
+    height: 450px;
+    text-align: center;
+    justify-items: center;
+    font-size: 30px;
+    vertical-align: middle;
+    width: 100vw;
+
+}
+
+.contactar p {
+    position: relative;
+    top: 10px;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+#resaltado {
+    position: relative;
+    top: 60px;
+
+    text-align: center;
+    font-size: 70px;
+    padding-top: 10px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#contact_button {
+    position: relative;
+    top: 20px;
+
+    width: 270px;
+    height: 90px;
+    text-align: center;
+    font-size: 80%;
+
+    background-color: red;
+    color: white;
+
+    border-radius: 50px;
+}
+
+#pie_pagina {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 120px;
+    padding-left: 70px;
+    width: 100%;
+    
+}
+#pie_pagina p {
+    color: gray;
+    font-size: 20px;
+}
+
+.Boton_pie_pagina {
+    position: relative;
+    left: 47%;
+    margin-right: 35px;
+    height: 35px;
+    width: 120px;
+    color: gray;
+    background: none;
+    border: 0px;
+    font-size: larger;
+    font-weight: bold;
+}
+
+#contenido_principal {
+    background-color: black;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-top: 0px;
+    width: 100vw;
+
+    border-style: solid;
+    border-width: 5px;
+    border-color: gray;
+
+}
+
+#logo_page {
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+
+.logo_red {
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    position: relative;
+    left: 77%;
+    margin-right: 20px;
+    border-radius: 100%;
+}
+
+#nota_autor {
+    margin-left: 70px;
+    margin-bottom: 0px;
+    color: gray;
+    font-size: 20px;
+}
+
+.contenedor img {
+    width: 500px;
+    height:80%;
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+.titulo {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: gray;
+    font-size: 25px;
+}
+
+html, body {
+    width: 100vw;
+    overflow-x: hidden;
+}
